@@ -1,6 +1,6 @@
 LE MUEVO PARA QUE HAGA EFECTO EL PULL
 Segundo cambio realizado desde el repositorio remoto.
-
+ESTE CAMBIO SERA DESCARTADO 
 # Git - Actividad 1
 
 Proyecto de práctica para demostrar el uso de comandos esenciales

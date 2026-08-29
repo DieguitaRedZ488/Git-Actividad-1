@@ -25,6 +25,8 @@ Aplicar comandos de Git relacionados con:
 
 - Repositorios
 - Archivos y staging
+
+- Este cambio será descartado.
 - Commits
 - Ramas
 - Integración de cambios

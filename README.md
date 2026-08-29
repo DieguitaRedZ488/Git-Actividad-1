@@ -29,6 +29,8 @@ Aplicar comandos de Git relacionados con:
 - Este cambio será descartado.
 - Commits
 - Ramas
+
+Este cambio será descartado.
 - Integración de cambios
 - Repositorios remotos
 - Deshacer cambios
